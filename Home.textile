@@ -1,0 +1,16 @@
+.h1 Todos
+
+* populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
+* figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast
+* hide advanced params by default
+* single page-ify. 
+* parse blast output to add links to databases sequences
+* blast installation dir optionally specified in config.yml file. Same for http server port. (follow example used for db_root
+* javascript aspects..
+* restyle the form when it's stable
+
+
+.h1 Maybes:
+
+* gem distribution?
+* Hmmer support?
