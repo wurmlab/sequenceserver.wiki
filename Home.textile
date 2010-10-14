@@ -1,4 +1,4 @@
-.h1 Todos
+h2. Todos
 
 * populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
 * figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast
@@ -10,7 +10,7 @@
 * restyle the form when it's stable
 
 
-.h1 Maybes:
+h2. Maybes:
 
 * gem distribution?
 * Hmmer support?
