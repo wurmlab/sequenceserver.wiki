@@ -1,16 +1,19 @@
 h2. Todos
 
-* populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
-* figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast
-* hide advanced params by default
-* single page-ify. 
-* parse blast output to add links to databases sequences
-* blast installation dir optionally specified in config.yml file. Same for http server port. (follow example used for db_root
-* javascript aspects..
-* restyle the form when it's stable
+h3. before people can start using it
+#  populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
+# parse blast output to add links to databases sequences
+# javascript aspects...
+# figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,
 
+h3. before distributing/advertising
+# hide advanced params by default
+# single page-ify. 
+# at each startup, search for new fasta databases (ie find all files in db dir & if they don't have a .pin (or other standard blast extension), check if they could be fasta. if yes, run makeblastdb on newly discovered databases after guessing if they are nucleotide or protein.
+# restyle the form when it's stable (maybe Cedric can do it?)
+# gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file. Same for http server port. (follow example used for db_root)
+# make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
+# discuss license. One suggestion: free for non-profit organizations (academics etc), $100 per server for businesses. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). 
 
-h2. Maybes:
-
-* gem distribution?
+h2. Maybe in the future:
 * Hmmer support?
