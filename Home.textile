@@ -15,5 +15,7 @@ h3. before distributing/advertising
 # make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
 # discuss license. One suggestion: free for non-profit organizations (academics etc), $100 per server for businesses. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). 
 
-h2. Maybe in the future:
+
+h3. Maybe for future versions:
+* if we can have an ncbi-type "blastgraphic" that visually summarizes hits and their coordinates
 * Hmmer support?
