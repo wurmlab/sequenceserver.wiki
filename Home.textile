@@ -1,21 +1,31 @@
 h2. Todos
 
-h3. before people can start using it
-#  populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
-# parse blast output to add links to databases sequences
+h3. before people can start using it (eg: on Fourmidable)
 # javascript aspects...
+## constrain blast methods based on sequence type 
+## constrain blast databases based os blast method
+## show results in same window
+## show retrieved sequences in same window?
+## hide advanced params by default
 # figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,
+# restyle the form when it's stable (maybe Cedric can do it?)
+# parse blast output to allow users to select multiple sequences. (checkbox in front of each)... or easier: add "retrieve all" button
 
-h3. before distributing/advertising
-# hide advanced params by default
+h3. before distributing/advertising as server
 # single page-ify. 
 # at each startup, search for new fasta databases (ie find all files in db dir & if they don't have a .pin (or other standard blast extension), check if they could be fasta. if yes, run makeblastdb on newly discovered databases after guessing if they are nucleotide or protein.
-# restyle the form when it's stable (maybe Cedric can do it?)
 # gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file. Same for http server port. (follow example used for db_root)
 # make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
 # discuss license. One suggestion: free for non-profit organizations (academics etc), $100 per server for businesses. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). 
+# use ncbi's html output?
 
 
 h3. Maybe for future versions:
 * if we can have an ncbi-type "blastgraphic" that visually summarizes hits and their coordinates
 * Hmmer support?
+
+
+h3. done
+
+#  populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
+# parse blast output to add links to databases sequences
