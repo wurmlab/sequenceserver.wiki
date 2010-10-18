@@ -9,7 +9,6 @@ h3. before people can start using it (eg: on Fourmidable)
 ## hide advanced params by default
 # figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,
 # restyle the form when it's stable (maybe Cedric can do it?)
-# parse blast output to allow users to select multiple sequences. (checkbox in front of each)... or easier: add "retrieve all" button
 
 h3. before distributing/advertising as server
 # single page-ify. 
@@ -30,3 +29,4 @@ h3. done
 
 #  populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
 # parse blast output to add links to databases sequences
+# parse blast output to allow users to select multiple sequences. (checkbox in front of each)... or easier: add "retrieve all" button
