@@ -7,7 +7,7 @@ h3. before people can start using it (eg: on Fourmidable)
 ## show results in same window
 ## show retrieved sequences in same window?
 ## hide advanced params by default
-# figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,
+# figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,"seekseq " (can be pronounced seek seek), "seqseek" (funnier? because it can be pronounced seek-seek or sexeek :)
 # restyle the form when it's stable (maybe Cedric can do it?)
 
 h3. before distributing/advertising as server
