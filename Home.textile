@@ -1,32 +1,29 @@
 h2. Todos
 
 h3. before people can start using it (eg: on Fourmidable)
-# javascript aspects...
-## constrain blast methods based on sequence type 
-## constrain blast databases based os blast method
-## show results in same window
-## show retrieved sequences in same window?
-## hide advanced params by default
-# restyle the form when it's stable (maybe Cedric can do it?)
+* javascript aspects...
+** constrain blast methods based on sequence type (requires "blast_methods_for_query_type")
+** constrain blast databases based on blast method (uses "database_type_for_blast_method")
+** hide advanced params by default
+* restyle the form (Cedric!?!)
+* fix sequence type guess. Do a lazy cleanup of the sequence (as suggested by tomoakin: .gsub(" \t\r\n0-9", '')). And only guess if we have more than 50 remaining characters.
+* format the results (both blast & sequence retrieval) at least a little bit.  (whether they show on separate pages or new pages doesn't matter).
+
 
 h3. before distributing/advertising as server
-# single page-ify. 
-# Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases. 
-# gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file. Same for http server port. (follow example used for db_root)
-# make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
-# discuss license. One suggestion: free for non-profit organizations (academics etc), $100 per server for businesses. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). 
-# use ncbi's html output?
-# add evalue selection slider?
+* remove unnecessary output thats being printed to stdout (eg: make command? silent)
+* add line giving exact server url (n00b-biologists don't know what "== Sinatra/1.1.0 has taken the stage on 4567 for development with backup from WEBrick" means.
+* add a link to sequenceserver.com to the bottom of every page
 
+h3. optional
+* single page-ify. 
+* Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases. 
+* gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file.
+* make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
+* use blast_formatter to create html output (seems like it may not work for locally executed blasts with 2.2.24)
+* add evalue selection slider?
+* add a "ping-back" to see who is using/installing the server where?  (possibly interactively ask for email address when user is running it the first time)
+* if we can have an ncbi-type "blastgraphic" that visually summarizes hits and their coordinates (use bio-graphics - maybe with help from jan's student)
 
-h3. Maybe for future versions:
-* if we can have an ncbi-type "blastgraphic" that visually summarizes hits and their coordinates
-* Hmmer support?
-
-
-h3. done
-
-#  populating the web form with the database hash. And getting that information back to the search.rb (blast command can take multiple dbs like @blastp -db "protDatabaseOne.fasta protDatabaseTwo.fasta" ...@
-# parse blast output to add links to databases sequences
-# parse blast output to allow users to select multiple sequences. (checkbox in front of each)... or easier: add "retrieve all" button
-# figure out good name. Ideas "SequenceSearchServer", "iServeSequences", iSearch, iBlast, webBlast, blastweb, blastServ,"seekseq " (can be pronounced seek seek), "seqseek" (funnier? because it can be pronounced seek-seek or sexeek :)  -- seqseek a bit taken... blastseq wins.
+h2. monetization? 
+* free for non-profit organizations (academics & people fixing the bad things in the world), $100 per server for businesses. Do this right away. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). (hmmer requires more development…)
