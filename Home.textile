@@ -15,7 +15,8 @@ h3. before distributing/advertising as server
 * add line giving exact server url (n00b-biologists don't know what "== Sinatra/1.1.0 has taken the stage on 4567 for development with backup from WEBrick" means.
 * add a link to sequenceserver.com to the bottom of every page
 * check ruby (1.8.7) and bioruby (1.4.1) and sinatra (1.1.0) versions. Let the user proceed with a warning...
-```begin
+```ruby
+begin
   gem "bioruby",  ">=1.4.1"
 rescue GEM::LoadError
   #error not installed
