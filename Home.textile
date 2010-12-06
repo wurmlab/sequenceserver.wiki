@@ -8,6 +8,7 @@ h3. before people can start using it (eg: on Fourmidable)
 * restyle the form (Cedric!?!)
 * <del>fix sequence type guess. Do a lazy cleanup of the sequence ("bioruby/bioruby#14":https://github.com/bioruby/bioruby/issues#issue/14). And only guess if we have more than 50 remaining characters.</del>
 * format the results (both blast & sequence retrieval) at least a little bit (just but a box and a background) - whether they show on separate pages or new pages doesn't matter).
+* make sure we use advanced params, and check they contains no | or ; (for security)
 
 
 h3. before distributing/advertising as server
