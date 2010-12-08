@@ -7,7 +7,7 @@ h3. before people can start using it (eg: on Fourmidable)
 ** hide advanced params by default
 * restyle the form (Cedric!?!)
 * <del>fix sequence type guess. Do a lazy cleanup of the sequence ("bioruby/bioruby#14":https://github.com/bioruby/bioruby/issues#issue/14). And only guess if we have more than 50 remaining characters.</del>
-* format the results (both blast & sequence retrieval) at least a little bit (just but a box and a background) - whether they show on separate pages or new pages doesn't matter).
+* <del>format the results (both blast & sequence retrieval) at least a little bit (just but a box and a background) - whether they show on separate pages or new pages doesn't matter).</del>
 * make sure we use advanced params, and check they contains no | or ; (for security)
 
 
@@ -25,7 +25,7 @@ end
 ```
 
 h3. optional
-* single page-ify
+* <del>single page-ify<del> (needs some refinement though)
 * Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases. 
 * gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file.
 * make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
