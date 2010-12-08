@@ -25,7 +25,7 @@ end
 ```
 
 h3. optional
-* <del>single page-ify<del> (needs some refinement though)
+* <del>single page-ify</del> (needs some refinement though)
 * Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases. 
 * gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file.
 * make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
