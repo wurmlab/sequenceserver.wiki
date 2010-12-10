@@ -1,7 +1,7 @@
 h2. Todos
 
 h3. before people can start using it (eg: on Fourmidable)
-* javascript aspects...
+* javascript aspects...*begun in branch ui_effects but need some fixing/imprevment - see commit messages *
 ** constrain blast methods based on sequence type (requires "blast_methods_for_query_type")
 ** constrain blast databases based on blast method (uses "database_type_for_blast_method")
 ** <del>hide advanced params by default</del>
