@@ -6,7 +6,7 @@ h3. before people can start using it (eg: on Fourmidable)
 ** <del>constrain blast methods based on sequence type (requires "blast_methods_for_query_type")</del> (buggy)
 ** <del>constrain blast databases based on blast method (uses "database_type_for_blast_method")</del> (buggy)
 ** <del>hide advanced params by default</del>
-* restyle the form (Cedric!?!)
+* <del>restyle the form (Cedric!?!)</del>
 * <del>fix sequence type guess. Do a lazy cleanup of the sequence ("bioruby/bioruby#14":https://github.com/bioruby/bioruby/issues#issue/14). And only guess if we have more than 50 remaining characters.</del>
 * <del>format the results (both blast & sequence retrieval) at least a little bit (just but a box and a background) - whether they show on separate pages or new pages doesn't matter).</del>
 * <del>make sure we use advanced params, and check they contains no | or ; (for security)</del>
