@@ -37,3 +37,4 @@ h3. optional
 
 h2. monetization? 
 * free for non-profit organizations (academics & people fixing the bad things in the world), $100 per server for businesses. Do this right away. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). (hmmer requires more development…)
+* formalize a license agreement - see [[License]]
