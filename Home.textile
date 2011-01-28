@@ -34,7 +34,3 @@ h3. optional
 * add evalue selection slider?
 * add a "ping-back" to see who is using/installing the server where?  (possibly interactively ask for email address when user is running it the first time)
 * if we can have an ncbi-type "blastgraphic" that visually summarizes hits and their coordinates (use bio-graphics - maybe with help from jan's student). EBI's blast gives very nice visual output: http://www.ebi.ac.uk/Tools/services/rest/wublast/result/wublast-I20101129-034335-0878-50971453/visual-png
-
-h2. monetization? 
-* free for non-profit organizations (academics & people fixing the bad things in the world), $100 per server for businesses. Do this right away. An alternate idea: "freemium model" (blastsearch for free... hmm builder & hmm-search for $). (hmmer requires more development…)
-* formalize a license agreement - see [[License]]
