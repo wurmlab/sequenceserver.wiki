@@ -12,7 +12,7 @@ are permitted provided that the following conditions are met:
 
    a) place your modifications, in the Public Domain or otherwise
       make them Freely Available, such as by posting said
-      modifications to Usenet or an equivalent medium, or by allowing
+      modifications to Usenet or Github or an equivalent medium, or by allowing
       the author to include your modifications in the software.
 
    b) use the modified software only within your corporation or
