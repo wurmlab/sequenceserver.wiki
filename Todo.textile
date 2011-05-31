@@ -2,7 +2,7 @@ h2. Todos
 
 h3. before people can start using it (eg: on Fourmidable)
 * javascript aspects...
-** take care of some ui bugs (see commit log) (in master now)
+** <del>take care of some ui bugs (see commit log) (in master now)</del>
 ** <del>constrain blast methods based on sequence type (requires "blast_methods_for_query_type")</del> (buggy)
 ** <del>constrain blast databases based on blast method (uses "database_type_for_blast_method")</del> (buggy)
 ** <del>hide advanced params by default</del>
@@ -27,8 +27,8 @@ end
 
 h3. optional
 * <del>single page-ify</del> (needs some refinement though)
-* Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases. 
-* gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file.
+* <del>Provide helper script or function. It should search for new fasta databases (ie find all files in db dir & if they don't have corresponding blast database), check if they could be fasta. if no, warn.if yes, guess whether nucleotide or protein, ask user for "title" and run makeblastdb on newly discovered databases.</del>
+* <strong>gem distribution? (so that you can set it up as easily as sinatra.rb) or "normal" installation with server port, fasta databases & blast jconfig.yml file.</strong>
 * make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
 * use blast_formatter to create html output (seems like it may not work for locally executed blasts with 2.2.24)
 * add evalue selection slider?
