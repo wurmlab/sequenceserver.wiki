@@ -3,8 +3,8 @@ h2. Todos
 h3. before people can start using it (eg: on Fourmidable)
 * javascript aspects...
 ** <del>take care of some ui bugs (see commit log) (in master now)</del>
-** <del>constrain blast methods based on sequence type (requires "blast_methods_for_query_type")</del> (buggy)
-** <del>constrain blast databases based on blast method (uses "database_type_for_blast_method")</del> (buggy)
+** <del>constrain blast methods based on sequence type (requires "blast_methods_for_query_type")</del> <del>(buggy)</del>
+** <del>constrain blast databases based on blast method (uses "database_type_for_blast_method")</del> <del>(buggy)</del>
 ** <del>hide advanced params by default</del>
 * <del>restyle the form (Cedric!?!)</del>
 * <del>fix sequence type guess. Do a lazy cleanup of the sequence ("bioruby/bioruby#14":https://github.com/bioruby/bioruby/issues#issue/14). And only guess if we have more than 50 remaining characters.</del>
