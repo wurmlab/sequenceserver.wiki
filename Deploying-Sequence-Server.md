@@ -1,3 +1,5 @@
+**Note: This document is a work in progress (read, currently incomplete).**
+
 Sequence Server can be deployed on Apache/Nginix with Phusion Passenger a.k.a mod_rails, or mod_rack.
 
 ## Setting up mod_rack
