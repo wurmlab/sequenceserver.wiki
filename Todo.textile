@@ -1,5 +1,7 @@
 h2. Todos
 
+*Note: Please use the issue tracker for any feature request.*
+
 h3. before distributing/advertising as server
 * <del>remove unnecessary output thats being printed to stdout (eg: make command? silent)</del>
 * add line giving exact server url (n00b-biologists don't know what "== Sinatra/1.1.0 has taken the stage on 4567 for development with backup from WEBrick" means.
