@@ -1,19 +1,6 @@
-h2. Todo
-
 *Note: Please use the issue tracker for any feature request.*
 
-h3. before distributing/advertising as server
 * add line giving exact server url (n00b-biologists don't know what "== Sinatra/1.1.0 has taken the stage on 4567 for development with backup from WEBrick" means.
-* check ruby (1.8.7) and sinatra (1.1.0) versions. Let the user proceed with a warning...
-```ruby
-begin
-  gem "bioruby",  ">=1.4.1"
-rescue GEM::LoadError
-  #error not installed
-end
-```
-
-h3. optional
 * make good webvertisement showing example (like sinatra.rb). With screenshots, demo site, feature list, "news", light documentation.
 * use blast_formatter to create html output (seems like it may not work for locally executed blasts with 2.2.24)
 * add a "ping-back" to see who is using/installing the server where?  (possibly interactively ask for email address when user is running it the first time)
