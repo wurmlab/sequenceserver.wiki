@@ -1,2 +1,2 @@
-1. [[Todo]]
-2. [[Configuring Sequence Server]]
+1. [[Configuring Sequence Server]]
+2. [[Scratch]]
