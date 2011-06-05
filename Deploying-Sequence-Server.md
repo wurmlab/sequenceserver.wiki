@@ -24,3 +24,11 @@ For Apache, you can do something like this:
 
 1. Create a new file called `passenger.load` in `/etc/apache2/mods-available`, and add the lines there.
 2. Run `a2enmod passenger`. This will ask you to restart apache2 with instructions on how to do the same. On my machine, I had to run `/etc/init.d/apache2 restart`
+
+#### Nginix
+
+TODO
+
+### Deploying Sequence Server
+
+#### Apache
