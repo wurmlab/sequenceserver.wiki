@@ -16,4 +16,11 @@ Sequence Server can be deployed on Apache/Nginix with Phusion Passenger a.k.a mo
     # for nginix
     passenger-install-nginix-module
 
-Follow instructions on screen. The installer will let you know of any missing software that is required to setup passenger, and also how to install them.
+Follow instructions on screen. The installer will let you know of any missing software that is required to setup passenger, and also how to install them. Towards the end of installation, after the installer has finished building modules corresponding to your webserver, it will ask you to edit your webserver configuration files and some lines, so that your webserver knows how to load `passenger`.
+
+#### Apache
+
+For Apache, you can do something like this:
+
+1. Create a new file called `passenger.load` in `/etc/apache2/mods-available`, and add the lines there.
+2. Run `a2enmod passenger`. This will ask you to restart apache2 with instructions on how to do the same. On my machine, I had to run `/etc/init.d/apache2 restart`
