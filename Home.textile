@@ -1,4 +1,4 @@
 1. [[Configuring Sequence Server]]
 2. [[Deploying Sequence Server]]
 3. [[Frequently Asked Questions]] 
-3. [[Scratch]]
+4. [[Scratch]]
