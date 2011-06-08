@@ -32,3 +32,14 @@ TODO
 ### Deploying Sequence Server
 
 #### Apache
+
+```apache
+<VirtualHost *:80>
+        ServerName localhost
+        DocumentRoot /home/yeban/src/sequenceserver/public
+        <Directory /home/yeban/src/sequenceserver/public>
+                Allow from all
+                Options -MultiViews
+        </Directory>
+</VirtualHost>
+```
