@@ -1,6 +1,6 @@
 **Note: This document is a work in progress (read, currently incomplete).**
 
-Sequence Server can be deployed on Apache/Nginix with Phusion Passenger a.k.a mod_rails, or mod_rack.
+If you would like to deploy BLAST as part of a standard website, and have it show up as a normal webdirectory, SequenceServer can be deployed on Apache/Nginix with Phusion Passenger a.k.a mod_rails, or mod_rack.
 
 ## Setting up mod_rack
 
