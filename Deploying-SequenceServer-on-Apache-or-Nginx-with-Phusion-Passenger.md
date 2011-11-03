@@ -31,6 +31,8 @@ TODO
 
 ### Root URI
 
+Like, antgenomes.org or localhost.
+
 #### Apache
 
 ```apache
@@ -49,6 +51,8 @@ TODO
 TODO
 
 ### Sub URI
+
+Like, antgenomes.org/blast or localhost/sequenceserver.
 
 #### Apache
 ```apache
