@@ -43,3 +43,18 @@ TODO
         </Directory>
 </VirtualHost>
 ```
+
+```apache
+<VirtualHost *:80>
+	ServerName localhost
+	DocumentRoot /var/www/
+	<Directory /var/www>
+		Allow from all
+	</Directory>
+
+	RackBaseURI /sequenceserver
+	<Directory /var/www/sequenceserver>
+		Options -MultiViews
+	</Directory>
+</VirtualHost>
+```
