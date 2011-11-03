@@ -29,7 +29,9 @@ For Apache, you can do something like this:
 
 TODO
 
-### Deploying Sequence Server
+## Deploying Sequence Server
+
+### Root URI
 
 #### Apache
 
@@ -44,6 +46,13 @@ TODO
 </VirtualHost>
 ```
 
+#### Nginix
+
+TODO
+
+### Sub URI
+
+#### Apache
 ```apache
 <VirtualHost *:80>
 	ServerName localhost
@@ -58,3 +67,7 @@ TODO
 	</Directory>
 </VirtualHost>
 ```
+
+#### Nginix
+
+TODO
