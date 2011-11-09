@@ -1,1 +1,0 @@
-1. [[Deploying SequenceServer on Apache or Nginx with Phusion Passenger]]
